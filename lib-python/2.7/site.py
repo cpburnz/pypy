@@ -447,7 +447,7 @@ def setcopyright():
         "PyPy is maintained by the PyPy developers: http://pypy.org/")
     __builtin__.license = _Printer(
         "license",
-        "See https://foss.heptapod.net/pypy/pypy/-/blob/branch/default/LICENSE")
+        "See https://github.com/pypy/pypy/blob/main/LICENSE")
 
 
 class _Helper(object):
